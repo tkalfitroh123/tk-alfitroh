@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TK Alfitroh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Selamat Datang di Website TK Alfitroh</h1>
+    <nav>
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="beranda">
+    <h2>Beranda</h2>
+    <p>Website resmi TK Alfitroh untuk informasi sekolah, kegiatan belajar, dan galeri siswa.</p>
+  </section>
+
+  <section id="profil">
+    <h2>Profil Sekolah</h2>
+    <p>TK Alfitroh adalah lembaga pendidikan anak usia dini yang berfokus pada pembelajaran kreatif, islami, dan menyenangkan.</p>
+  </section>
+
+  <section id="galeri">
+    <h2>Galeri Kegiatan</h2>
+    <div class="slider">
+      <div class="slides" id="slides">
+        <figure>
+          <img src="assets/galeri1.jpg" alt="Belajar Menulis">
+          <figcaption>Belajar Menulis</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/galeri2.jpg" alt="botram org tua siswa">
+          <figcaption>botram org tua siswa</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/galeri3.jpg" alt="mesjid jami alfitroh">
+          <figcaption>Mesjid jami alfitroh</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/galeri4.jpg" alt="jalan menuju tk alfitroh">
+          <figcaption>jalan menuju tk alfitroh</figcaption>
+        </figure>
+      </div>
+      <button class="prev" onclick="prevSlide()">&#10094;</button>
+      <button class="next" onclick="nextSlide()">&#10095;</button>
+      <div class="dots" id="dots">
+        <span onclick="goToSlide(0)"></span>
+        <span onclick="goToSlide(1)"></span>
+        <span onclick="goToSlide(2)"></span>
+        <span onclick="goToSlide(3)"></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak Kami</h2>
+    <p>Email: tkalfitroh45@gmail.com</p>
+    <p>Telp: 085647058923</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TK Alfitroh. Semua Hak Dilindungi.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+header {
+  background: #4CAF50;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+header nav ul {
+  list-style: none;
+  margin-top: 10px;
+}
+header nav ul li {
+  display: inline;
+  margin: 0 10px;
+}
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+section {
+  padding: 30px;
+  text-align: center;
+}
+.slider {
+  position: relative;
+  max-width: 700px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+.slides figure {
+  min-width: 100%;
+  margin: 0;
+  position: relative;
+}
+.slides img {
+  width: 100%;
+  display: block;
+  border-radius: 15px;
+}
+.slides figcaption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 12px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 0 0 15px 15px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.slides figure.active figcaption {
+  opacity: 1;
+  transform: translateY(0);
+}
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 18px;
+}
+.prev { left: 10px; }
+.next { right: 10px; }
+.dots {
+  text-align: center;
+  margin-top: 10px;
+}
+.dots span {
+  display: inline-block;
+  height: 12px;
+  width: 12px;
+  margin: 3px;
+  background: #bbb;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.dots span.active {
+  background: #4CAF50;
+}
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
